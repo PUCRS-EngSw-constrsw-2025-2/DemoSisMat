@@ -1,0 +1,10 @@
+services:
+  micros-1:
+    build:
+      context: ./demoestudante
+      dockerfile: Dockerfile
+      tags: ["micros", "estudante"]
+    ports:
+      - 8080:8080
+    volumes:
+      - ./:/current:rw  
